@@ -31,7 +31,7 @@ const MyForm = () => {
               name="recipename"
               type="text"
               placeholder="Recipe name"
-              className="text-xl px-1 py-1 mb-5 text-start border-b border-foreground outline-none text-foreground focus:ring-1 focus:ring-foreground w-fit"
+              className="text-xl px-1 py-1 mb-5 text-start border-b border-foreground outline-none text-foreground focus:ring-1 focus:ring-foreground focus:rounded-lg w-fit"
             />
             <div className="flex flex-row gap-10 rounded-md text-background justify-between items-start">
               <div className="flex flex-col pb-3 text-foreground ">
@@ -42,7 +42,9 @@ const MyForm = () => {
                   name="recipedescription"
                   type="textarea"
                   placeholder="Recipe description"
-                  className="text-xl px-1 py-1 mb-5 text-start border-b border-foreground outline-none text-foreground focus:ring-1 focus:ring-foreground"
+                  className="text-xl px-1 py-1 mb-5 text-start border-b border-foreground outline-none text-foreground focus:ring-1 focus:ring-foreground focus:rounded-lg"
+                  rows={8}
+                  cols={40}
                 />
               </div>
             </div>
@@ -56,7 +58,7 @@ const MyForm = () => {
                   name="preptime"
                   type="number"
                   placeholder="Prepping time"
-                  className="text-xl px-1 py-1 mb-5 text-start items-center border-b border-foreground outline-none text-foreground focus:ring-1 focus:ring-foreground w-fit"
+                  className="text-xl px-1 py-1 mb-5 text-start items-center border-b border-foreground outline-none text-foreground focus:ring-1 focus:ring-foreground focus:rounded-lg w-fit"
                 />{" "}
                 <p>Minutes</p>
               </div>
@@ -65,7 +67,7 @@ const MyForm = () => {
                   name="cooktime"
                   type="number"
                   placeholder="Cooking time"
-                  className="text-xl px-1 py-1 mb-5 text-start items-center border-b border-foreground outline-none text-foreground focus:ring-1 focus:ring-foreground w-fit"
+                  className="text-xl px-1 py-1 mb-5 text-start items-center border-b border-foreground outline-none text-foreground focus:ring-1 focus:ring-foreground focus:rounded-lg w-fit"
                 />{" "}
                 <p>Minutes</p>
               </div>
@@ -74,7 +76,7 @@ const MyForm = () => {
                   name="servings"
                   type="number"
                   placeholder="Servings"
-                  className="text-xl px-1 py-1 mb-5 text-start items-center border-b border-foreground outline-none text-foreground focus:ring-1 focus:ring-foreground w-fit"
+                  className="text-xl px-1 py-1 mb-5 text-start items-center border-b border-foreground outline-none text-foreground focus:ring-1 focus:ring-foreground focus:rounded-lg w-fit"
                 />{" "}
                 <p>Servings</p>
               </div>
@@ -82,7 +84,7 @@ const MyForm = () => {
                 name="mealtype"
                 type="text"
                 placeholder="Meal type"
-                className="text-xl px-1 py-1 mb-5 text-start items-center border-b border-foreground outline-none text-foreground focus:ring-1 focus:ring-foreground w-fit"
+                className="text-xl px-1 py-1 mb-5 text-start items-center border-b border-foreground outline-none text-foreground focus:ring-1 focus:ring-foreground focus:rounded-lg w-fit"
               />
             </div>
             <div className="grid grid-cols-2 gap-8 pb-10">
@@ -105,7 +107,7 @@ const MyForm = () => {
                   name="recipeinstruction"
                   type="textarea"
                   placeholder="Instructions"
-                  className="border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-foreground"
+                  className="border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-1 focus:ring-foreground focus:rounded-lg"
                 />
               </div>
             </div>
