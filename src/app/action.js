@@ -3,7 +3,7 @@ const action = async (prevState, formData) => {
   await new Promise((resolve) =>
     setTimeout(resolve, 1500),
   );
-  const resname = formData.get(
+  const text = formData.get(
     "recipename",
     "mealtype",
     "ingredients",
@@ -27,7 +27,7 @@ const action = async (prevState, formData) => {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          name: { resname },
+          name: { text },
           textarea: { textarea },
           number: { number },
         }),
